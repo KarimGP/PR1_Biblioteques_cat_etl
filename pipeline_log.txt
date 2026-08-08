@@ -1,0 +1,27 @@
+=== Pas 1/4: Extract ===
+Descarregats 33501 registres
+=== Pas 2/4: Transform ===
+Guardades 898 biblioteques a data/processed/biblioteques.csv
+=== Pas 3/4: Load ===
+Carregades 898 files a la taula 'biblioteques'
+=== Pas 4/4: Export CSV per Power BI ===
+CSV actualitzat amb 898 files (font: SQLite)
+Pipeline completat correctament
+=== Pas 1/4: Extract ===
+Descarregats 33501 registres
+=== Pas 2/4: Transform ===
+Guardades 898 biblioteques a data/processed/biblioteques.csv
+=== Pas 3/4: Load ===
+Carregades 898 files a la taula 'biblioteques'
+=== Pas 4/4: Export CSV per Power BI ===
+CSV actualitzat amb 898 files (font: SQLite)
+Pipeline completat correctament
+=== Pas 1/4: Extract ===
+Descarregats 33501 registres
+=== Pas 2/4: Transform ===
+Guardades 898 biblioteques a data/processed/biblioteques.csv
+=== Pas 3/4: Load ===
+Carregades 898 files a la taula 'biblioteques'
+=== Pas 4/4: Export CSV per Power BI ===
+CSV actualitzat amb 898 files (font: SQLite)
+Pipeline completat correctament
