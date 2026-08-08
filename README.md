@@ -2,7 +2,7 @@
 Pipeline ETL complet que extreu 898 biblioteques de l'API de Transparència Catalunya, les transforma amb Python i DuckDB i les visualitza amb Power BI.
 
 ## Dashboard
-<img width="1151" height="647" alt="Dashboard_biblioteques _cat" src="https://github.com/user-attachments/assets/7c1c9f57-045a-4e60-81bf-cad44965052b" />
+<img width="1328" height="732" alt="image" src="https://github.com/user-attachments/assets/1ebb09a3-db31-4d0c-87d3-222687598dc0" />
 
 Enllaç BI: https://app.powerbi.com/view?r=eyJrIjoiOGE0YjFkMTUtY2VhNS00M2M2LWJiYjEtMTE5MjI0YzhhY2NlIiwidCI6IjE2MDMzYWMxLTJiNWMtNDMzMC1hYjM1LTM3YTY5OGIyZmQ0MSIsImMiOjl9
 
