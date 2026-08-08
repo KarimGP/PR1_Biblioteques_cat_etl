@@ -4,6 +4,8 @@ Pipeline ETL complet que extreu 898 biblioteques de l'API de Transparència Cata
 ## Dashboard
 <img width="1151" height="647" alt="Dashboard_biblioteques _cat" src="https://github.com/user-attachments/assets/7c1c9f57-045a-4e60-81bf-cad44965052b" />
 
+Enllaç BI: https://app.powerbi.com/view?r=eyJrIjoiOGE0YjFkMTUtY2VhNS00M2M2LWJiYjEtMTE5MjI0YzhhY2NlIiwidCI6IjE2MDMzYWMxLTJiNWMtNDMzMC1hYjM1LTM3YTY5OGIyZmQ0MSIsImMiOjl9
+
 ## Arquitectura
 API Transparència Catalunya → Python + Pandas → DuckDB Bronze → DuckDB Silver → DuckDB Gold → CSV → Power BI
 
